@@ -1,0 +1,51 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+.claude/settings.local.json
+
+# Jupyter, editors and macOS
+.ipynb_checkpoints/
+.jupyter/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+
+# Private corpus and generated RAG artifacts
+/data/raw/
+/data/prepared/
+/data/chunks/
+/data/embeddings/
+/data/indexes/
+/models/
+/qdrant_storage/
+/.chroma/
+
+# Local learning materials
+/CLAUDE.md
+/log.md
+/program.md
+/data/README.md
+/notebooks/
