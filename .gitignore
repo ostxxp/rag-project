@@ -45,6 +45,7 @@ htmlcov/
 
 # Local learning materials
 /CLAUDE.md
+/AGENTS.md
 /log.md
 /program.md
 /data/README.md
